@@ -198,9 +198,9 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 
 ## 📞 **Contact**
 
-**Raksha Rane** - [GitHub Profile](https://github.com/raksharane)
+**Raksha Rane** - [GitHub Profile](https://github.com/raksha-rane)
 
-Project Link: [https://github.com/raksharane/retailflow](https://github.com/raksharane/retailflow)
+Project Link: [https://github.com/raksha-rane/retailflow](https://github.com/raksharane/retailflow)
 
 ---
 
